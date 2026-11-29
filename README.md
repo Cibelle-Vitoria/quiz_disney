@@ -19,3 +19,6 @@ Dart e VS Code.
 ## 📸 Tela do jogo
 ![Jogo no terminal](print.png)
 
+
+##  Ferramentas
+Utilizei  vídeos por fora e ia para verificar  erros e compreender melhor algumas coisas.
