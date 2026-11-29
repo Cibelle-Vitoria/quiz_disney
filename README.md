@@ -16,8 +16,9 @@ A) Scar | B) Mufasa | C) Pumba | D) Rafiki
 Dart e VS Code.
 
 
-## 📸 Tela do jogo
-![Jogo no terminal](print.png)
+##  Tela do jogo
+<img width="407" height="578" alt="image" src="https://github.com/user-attachments/assets/1a0df59c-9ab5-4e48-979f-0a564f82bf55" />
+
 
 
 ##  Ferramentas
